@@ -28,11 +28,11 @@ Five design questions guide my writing on [LinkedIn](https://www.linkedin.com/in
 
 | Part | Topic | Design question |
 | --- | --- | --- |
-| 01 | Designing Production-Ready Enterprise AI Architecture | What evidence should an engineer see before approving an AI recommendation? |
-| 02 | Enterprise AI Gateway Architecture | Can an audit identify the specific agent that requested a tool call? |
-| 03 | Secure Model Context Protocol (MCP) Architecture | How should a client handle untrusted instructions in a tool response? |
-| 04 | Enterprise RAG Architecture | How do we check access before retrieval and record why a source was shown? |
-| 05 | Multi-Agent Orchestration Architecture | When one agent delegates to another, whose permissions apply? |
+| 01 | [Designing Production-Ready Enterprise AI Architecture](https://www.linkedin.com/posts/ilias-misailidis_microsoft-azure-enterpriseai-share-7533423826634895360-H9Ts/) | What evidence should an engineer see before approving an AI recommendation? |
+| 02 | [Enterprise AI Gateway Architecture](https://www.linkedin.com/posts/ilias-misailidis_microsoft-azure-microsoftfoundry-share-7534511442822127617-cPxY/) | Can an audit identify the specific agent that requested a tool call? |
+| 03 | [Secure MCP Architecture](https://www.linkedin.com/posts/ilias-misailidis_microsoft-azure-microsoftfoundry-share-7536378566087925760-2Q6Y/) | How should a client handle untrusted instructions in a tool response? |
+| 04 | [Enterprise RAG Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-rag-share-7538213071417303040-xUBO/) | How do we check access before retrieval and record why a source was shown? |
+| 05 | [Multi-Agent Orchestration Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-multiagentsystems-share-7543311973254520832-ndrQ/) | When one agent delegates to another, whose permissions apply? |
 
 ## Selected Microsoft certifications
 
