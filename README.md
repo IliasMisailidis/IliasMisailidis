@@ -8,7 +8,7 @@ I design hybrid Microsoft infrastructure and build diagnostic workflows with Pyt
 
 Before Uni Systems, I supported maritime IT operations across seven countries at Angelicoussis Group and led an ICT support team in the Hellenic Navy.
 
-[LinkedIn](https://www.linkedin.com/in/ilias-misailidis/) · [Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ) · [Microsoft Learn](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · [Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
+[LinkedIn](https://www.linkedin.com/in/ilias-misailidis/) · [Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ) · [Microsoft Learn](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · [Microsoft Tech Community](https://techcommunity.microsoft.com/users/iliasmisailidis/770533) · [Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
 
 ## Start with a question
 
@@ -35,6 +35,8 @@ Five design questions guide my writing on [LinkedIn](https://www.linkedin.com/in
 | 05 | [Multi-Agent Orchestration Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-multiagentsystems-share-7543311973254520832-ndrQ/) | When one agent delegates to another, whose permissions apply? |
 
 ## Community Contributions & Impact
+
+Member of [Microsoft Tech Community](https://techcommunity.microsoft.com/users/iliasmisailidis/770533) since 25 August 2020.
 
 **LinkedIn series · December 2026**  
 Analytics snapshot recorded on 1 January 2027, based on the five individual LinkedIn post exports.
