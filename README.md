@@ -1,42 +1,39 @@
-# Ilias P. Misailidis
+![Ilias P. Misailidis · Enterprise AI and cloud architecture · Build, evaluate, teach](assets/overview.svg)
 
-**Senior Microsoft Systems Engineer at Uni Systems · Microsoft Certified Trainer · Athens, Greece**
+<img src="assets/portrait.png" alt="Ilias P. Misailidis" width="104" align="right">
 
-[AI labs](#ai-labs) · [Teaching and research](#teaching-and-research) · [Microsoft credentials](#microsoft-credentials) · [LinkedIn](https://www.linkedin.com/in/ilias-misailidis/)
+## Senior Microsoft Systems Engineer at Uni Systems
 
-I design hybrid Microsoft infrastructure and build diagnostic workflows for IT operations. My work combines Python and PowerShell with Hyper-V, SCVMM and monitoring tools. I design approval and audit steps so engineers can review a proposed change, decide whether to run it and verify the result.
+I design hybrid Microsoft infrastructure and build diagnostic workflows with Python and PowerShell. My work spans Azure, Hyper-V, SCVMM and observability. I want engineers to see **what an agent observed, what it inferred and who can approve a change**.
 
-Before joining Uni Systems, I supported maritime IT operations across seven countries at Angelicoussis Group and led an ICT support team during my service in the Hellenic Navy.
+Before Uni Systems, I supported maritime IT operations across seven countries at Angelicoussis Group and led an ICT support team in the Hellenic Navy.
 
-## AI labs
+[LinkedIn](https://www.linkedin.com/in/ilias-misailidis/) · [Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ) · [Microsoft Learn](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · [Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
 
-| Project | What you can learn | Status |
+## Start with a question
+
+| Lab | What you can try | Automated checks |
 | --- | --- | --- |
-| [Personal AI Lab](https://github.com/IliasMisailidis/MCP-Server) | Trace a weather request through a local AI stack with Open WebUI, Ollama and FastAPI. Explore how the same service is exposed through MCP. | Weather service validated. FastMCP tested locally. Open WebUI integration with MCP is pending. |
-| [Azure Hybrid Agentic AIOps](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot) | Review the proposed architecture for investigating hybrid infrastructure incidents with Azure monitoring, Terraform and Microsoft Foundry. | Design and implementation plan. Azure deployment is pending. |
+| [01 · MCP weather tool](https://github.com/IliasMisailidis/MCP-Server) | Can a successful HTTP response break an AI tool? [Trace a request](https://github.com/IliasMisailidis/MCP-Server/blob/main/projects/project-001-weather-agent/docs/student-guide/08-contract-check.md) through FastMCP and FastAPI with a simulated provider. | [![Lab checks](https://github.com/IliasMisailidis/MCP-Server/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/MCP-Server/actions/workflows/portfolio-checks.yml) |
+| [02 · Hybrid AIOps](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot) | When is an HTTP 503 enough to identify a cause? [Grade two reports](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/tree/main/labs/incident-evaluation) against the same incident with different evidence. | [![Lab checks](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/actions/workflows/portfolio-checks.yml) |
+| [03 · Architecture Academy](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy) | Why did a valid number lead to bad advice? [Teach a 25-minute workshop](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy/tree/main/workshops/contract-review) with a Python exercise and a review key. | [![Lab checks](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy/actions/workflows/portfolio-checks.yml) |
 
-### Microsoft Foundry experiment in planning
+### Microsoft Foundry · What the tests prove
 
-**Can an agent tell a plausible explanation from a confirmed cause?** I plan to give an agent two versions of a synthetic incident. One contains only a monitoring alert. The other adds logs that establish the cause. The test will check whether the agent cites its evidence, asks for missing data and leaves remediation to a human reviewer.
+The incident lab checks whether a report cites the right events and withholds a diagnosis when the trace is missing. Its [optional Foundry runner](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/blob/main/labs/incident-evaluation/FOUNDRY.md) uses Microsoft Entra authentication. The automated checks use a simulated HTTP transport. Live model accuracy remains unmeasured.
 
-I use the the [Enterprise AI Cloud Architect Academy](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy) to document my learning.
+## Selected Microsoft certifications
+
+[![AI-103 · AI Apps and Agents](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-305 · Solutions Architect](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-700 · Network Engineer](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
 
 ## Teaching and research
 
 Since 2019, I’ve taught more than 1,000 hours in higher and post-secondary education, including postgraduate programming labs at the University of West Attica. I wrote *Wave Propagation in the Earth’s Environment* for the Hellenic Navy Petty Officers’ Academy and developed three Mu.SA course modules on service level management, user support and change support.
 
-I presented research at the Panhellenic Conference on Informatics on visualizing Moodle learning data (2018) and [radio propagation in next-generation cellular networks](https://doi.org/10.1145/3437120.3437264) (2020). [View my research on Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ).
+I first joined the Microsoft Certified Trainer program in 2020.\n\nI presented research at the Panhellenic Conference on Informatics on visualizing Moodle learning data (2018) and [radio propagation in next-generation cellular networks](https://doi.org/10.1145/3437120.3437264) (2020). [View my research on Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ).
 
 I hold an MSc in Internetworked Electronic Systems and am pursuing an MSc in Data Science and Machine Learning at the Hellenic Open University.
 
-## Microsoft credentials
+## Share a result
 
-- Azure AI Apps and Agents Developer Associate
-- Azure Solutions Architect Expert
-- Azure Network Engineer Associate
-
-[Microsoft Learn transcript](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · [Credly badges](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
-
-## Try a lab
-
-If you try a lab, please open an issue in its repository with the step you tried, the expected result and what happened. Use sample data and remove credentials and internal infrastructure details.
+If you find a counterexample, open an issue in the relevant lab with the input, expected result and observed behavior. Please use synthetic examples and keep private infrastructure details out of public reports.
