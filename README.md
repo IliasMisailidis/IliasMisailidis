@@ -30,7 +30,9 @@ The incident lab checks whether a report cites the right events and withholds a 
 
 Since 2019, I’ve taught more than 1,000 hours in higher and post-secondary education, including postgraduate programming labs at the University of West Attica. I wrote *Wave Propagation in the Earth’s Environment* for the Hellenic Navy Petty Officers’ Academy and developed three Mu.SA course modules on service level management, user support and change support.
 
-I first joined the Microsoft Certified Trainer program in 2020.\n\nI presented research at the Panhellenic Conference on Informatics on visualizing Moodle learning data (2018) and [radio propagation in next-generation cellular networks](https://doi.org/10.1145/3437120.3437264) (2020). [View my research on Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ).
+I first joined the Microsoft Certified Trainer program in 2020.
+
+I presented research at the Panhellenic Conference on Informatics on visualizing Moodle learning data (2018) and [radio propagation in next-generation cellular networks](https://doi.org/10.1145/3437120.3437264) (2020). [View my research on Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ).
 
 I hold an MSc in Internetworked Electronic Systems and am pursuing an MSc in Data Science and Machine Learning at the Hellenic Open University.
 
