@@ -1,6 +1,8 @@
 ![Ilias P. Misailidis · Enterprise AI and cloud architecture · Build, evaluate, teach](assets/overview.svg)
 
-## Senior Microsoft Systems Engineer at Uni Systems
+## Enterprise AI Architecture · Microsoft Foundry · Agentic AIOps
+
+**Senior Microsoft Systems Engineer at Uni Systems**
 
 I design hybrid Microsoft infrastructure and build diagnostic workflows with Python and PowerShell. My work spans Azure, Hyper-V, SCVMM and observability. I want engineers to see **what an agent observed, what it inferred and who can approve a change**.
 
@@ -24,6 +26,13 @@ The incident lab checks whether a report cites the right events and withholds a 
 
 [![AI-103 · AI Apps and Agents](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-305 · Solutions Architect](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-700 · Network Engineer](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
 
+### Microsoft AI badges
+
+| Achievement | Issued by Microsoft |
+| --- | --- |
+| [Activate Organizational Intelligence with Microsoft IQ - Proficient](https://www.credly.com/badges/9b2ab362-125b-4c89-8071-b47836c5d2be) | 23 Dec 2026 |
+| [Agentic AI Hackathon - Proficient](https://www.credly.com/badges/e95d61f2-0c25-47d3-a4e9-ae87dc6f608b) | 5 Nov 2026 |
+
 ## Teaching and research
 
 <img src="assets/portrait.png" alt="Ilias P. Misailidis" width="104" align="right">
@@ -32,9 +41,16 @@ Since 2019, I’ve taught more than 1,000 hours in higher and post-secondary edu
 
 I first joined the Microsoft Certified Trainer program in 2020.
 
-I presented research at the Panhellenic Conference on Informatics on visualizing Moodle learning data (2018) and [radio propagation in next-generation cellular networks](https://doi.org/10.1145/3437120.3437264) (2020). [View my research on Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ).
-
 I hold an MSc in Internetworked Electronic Systems and am pursuing an MSc in Data Science and Machine Learning at the Hellenic Open University.
+
+## Selected publications
+
+I presented both papers at the Panhellenic Conference on Informatics (PCI).
+
+- **PCI 2020** · [A Review on Propagation Related Issues for mm-Wave and THz Next Generation Cellular Networks](https://doi.org/10.1145/3437120.3437264)
+- **PCI 2018** · Visualization of educational data mined from the Moodle e-learning platform
+
+[Research profile and citations on Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ)
 
 ## Share a result
 
