@@ -1,7 +1,5 @@
 ![Ilias P. Misailidis · Enterprise AI and cloud architecture · Build, evaluate, teach](assets/overview.svg)
 
-<img src="assets/portrait.png" alt="Ilias P. Misailidis" width="104" align="right">
-
 ## Senior Microsoft Systems Engineer at Uni Systems
 
 I design hybrid Microsoft infrastructure and build diagnostic workflows with Python and PowerShell. My work spans Azure, Hyper-V, SCVMM and observability. I want engineers to see **what an agent observed, what it inferred and who can approve a change**.
@@ -27,6 +25,8 @@ The incident lab checks whether a report cites the right events and withholds a 
 [![AI-103 · AI Apps and Agents](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-305 · Solutions Architect](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-700 · Network Engineer](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
 
 ## Teaching and research
+
+<img src="assets/portrait.png" alt="Ilias P. Misailidis" width="104" align="right">
 
 Since 2019, I’ve taught more than 1,000 hours in higher and post-secondary education, including postgraduate programming labs at the University of West Attica. I wrote *Wave Propagation in the Earth’s Environment* for the Hellenic Navy Petty Officers’ Academy and developed three Mu.SA course modules on service level management, user support and change support.
 
