@@ -34,6 +34,19 @@ Five design questions guide my writing on [LinkedIn](https://www.linkedin.com/in
 | 04 | [Enterprise RAG Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-rag-share-7538213071417303040-xUBO/) | How do we check access before retrieval and record why a source was shown? |
 | 05 | [Multi-Agent Orchestration Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-multiagentsystems-share-7543311973254520832-ndrQ/) | When one agent delegates to another, whose permissions apply? |
 
+## Community Contributions & Impact
+
+**LinkedIn series · December 2026**  
+Analytics snapshot recorded on 1 January 2027, based on the five individual LinkedIn post exports.
+
+| Published posts | Impressions | Members reached* | Social engagements | Reactions | Comments | Reposts | Social engagement rate |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 5 | 763 | 402 | 23 | 16 | 7 | 0 | 3.01% |
+
+\* Members reached is summed across posts and may include the same people more than once. Social engagement rate is calculated as total social engagements divided by total impressions.
+
+Community discussions have explored per-agent identity and audit attribution, read-only MCP tools with human approval gates, indirect prompt injection, and access control and auditability in enterprise RAG.
+
 ## Selected Microsoft certifications
 
 [![AI-103 · AI Apps and Agents](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-305 · Solutions Architect](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-700 · Network Engineer](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
