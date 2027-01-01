@@ -22,6 +22,18 @@ Before Uni Systems, I supported maritime IT operations across seven countries at
 
 The incident lab checks whether a report cites the right events and withholds a diagnosis when the trace is missing. Its [optional Foundry runner](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/blob/main/labs/incident-evaluation/FOUNDRY.md) uses Microsoft Entra authentication. The automated checks use a simulated HTTP transport. Live model accuracy remains unmeasured.
 
+## Enterprise AI Architecture · LinkedIn series
+
+Five design questions guide my writing on [LinkedIn](https://www.linkedin.com/in/ilias-misailidis/).
+
+| Part | Topic | Design question |
+| --- | --- | --- |
+| 01 | Designing Production-Ready Enterprise AI Architecture | What evidence should an engineer see before approving an AI recommendation? |
+| 02 | Enterprise AI Gateway Architecture | Can an audit identify the specific agent that requested a tool call? |
+| 03 | Secure Model Context Protocol (MCP) Architecture | How should a client handle untrusted instructions in a tool response? |
+| 04 | Enterprise RAG Architecture | How do we check access before retrieval and record why a source was shown? |
+| 05 | Multi-Agent Orchestration Architecture | When one agent delegates to another, whose permissions apply? |
+
 ## Selected Microsoft certifications
 
 [![AI-103 · AI Apps and Agents](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-305 · Solutions Architect](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-700 · Network Engineer](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
