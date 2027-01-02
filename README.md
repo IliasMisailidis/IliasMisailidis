@@ -8,7 +8,7 @@ I design hybrid Microsoft infrastructure and build diagnostic workflows with Pyt
 
 Before Uni Systems, I supported maritime IT operations across seven countries at Angelicoussis Group and led an ICT support team in the Hellenic Navy.
 
-[LinkedIn](https://www.linkedin.com/in/ilias-misailidis/) · [Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ) · [Microsoft Learn](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · [Microsoft Tech Community](https://techcommunity.microsoft.com/users/iliasmisailidis/770533) · [Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
+[LinkedIn](https://www.linkedin.com/in/ilias-misailidis/) · [Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ) · [Microsoft Learn](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · [Microsoft Tech Community](https://techcommunity.microsoft.com/users/iliasmisailidis/770533) · [Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly) · [Sessionize Speaker Profile](https://sessionize.com/ilias-p-misailidis/)
 
 ## Start with a question
 
