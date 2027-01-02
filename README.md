@@ -77,13 +77,6 @@ Microsoft Foundry is my current AI specialization; enterprise solutions also req
 
 I distinguish working local labs from proposed integrations or unverified production results. Cloud portability and interoperability are architectural goals, not claims of AWS or Google Cloud certification.
 
-## Cisco credentials & networking
-
-- **Cisco Certified Network Associate (CCNA)** — earned credential; current validity not yet verified.
-- **Cisco CyberOps Associate** — earned credential; exact badge title and current validity pending verification.
-
-[Cisco and other credential evidence on Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly). Cisco credentials complement my Microsoft Azure networking and enterprise AI architecture focus; they are not included in the active Microsoft certification count.
-
 ## Microsoft certifications · Expert & Associate
 
 [Verified Microsoft Learn transcript](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · 6 active role-based certifications (1 Expert, 5 Associate).
@@ -102,6 +95,16 @@ I distinguish working local labs from proposed integrations or unverified produc
 | --- | --- |
 | [Activate Organizational Intelligence with Microsoft IQ - Proficient](https://www.credly.com/badges/9b2ab362-125b-4c89-8071-b47836c5d2be) | 23 Dec 2026 |
 | [Agentic AI Hackathon - Proficient](https://www.credly.com/badges/e95d61f2-0c25-47d3-a4e9-ae87dc6f608b) | 5 Nov 2026 |
+
+## Cisco certifications · Associate
+
+[Credential profile on Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly) · Previously earned credentials; current validity is not yet verified.
+
+### Associate
+
+[![Cisco Certified Network Associate (CCNA)](assets/CCNA.svg)](https://www.credly.com/users/ilias-p-misailidis/badges/credly) [![Cisco CyberOps Associate](assets/CyberOps.svg)](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
+
+Cisco credentials complement my Microsoft Azure networking and enterprise AI architecture focus. Exact CyberOps badge title pending verification.
 
 ## Teaching and research
 
