@@ -96,15 +96,27 @@ I distinguish working local labs from proposed integrations or unverified produc
 | [Activate Organizational Intelligence with Microsoft IQ - Proficient](https://www.credly.com/badges/9b2ab362-125b-4c89-8071-b47836c5d2be) | 23 Dec 2026 |
 | [Agentic AI Hackathon - Proficient](https://www.credly.com/badges/e95d61f2-0c25-47d3-a4e9-ae87dc6f608b) | 5 Nov 2026 |
 
-## Cisco certifications · Associate
+## Cisco certifications · Specialist & Associate
 
 [Credential profile on Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly) · Previously earned credentials; current validity is not yet verified.
+
+### Specialist
+
+[![Cisco ENCOR (350-401): Enterprise Core](assets/ENCOR.svg)](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
+
+ENCOR (350-401) reported earned; credential evidence and current validity pending verification. This is not a claim of full CCNP Enterprise certification.
 
 ### Associate
 
 [![Cisco Certified Network Associate (CCNA)](assets/CCNA.svg)](https://www.credly.com/users/ilias-p-misailidis/badges/credly) [![Cisco CyberOps Associate](assets/CyberOps.svg)](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
 
 Cisco credentials complement my Microsoft Azure networking and enterprise AI architecture focus. Exact CyberOps badge title pending verification.
+
+## Project Management Institute (PMI)
+
+[![Certified Associate in Project Management (CAPM)](assets/CAPM.svg)](https://www.credly.com/users/ilias-p-misailidis/badges/credly)
+
+Certified Associate in Project Management (CAPM) — earned May 2025; current status pending verification.
 
 ## Teaching and research
 
