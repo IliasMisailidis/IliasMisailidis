@@ -24,7 +24,7 @@ The incident lab checks whether a report cites the right events and withholds a 
 
 ## Enterprise AI Architecture · LinkedIn series
 
-Five design questions guide my writing on [LinkedIn](https://www.linkedin.com/in/ilias-misailidis/).
+Six design questions guide my writing on [LinkedIn](https://www.linkedin.com/in/ilias-misailidis/).
 
 | Part | Topic | Design question |
 | --- | --- | --- |
@@ -33,6 +33,7 @@ Five design questions guide my writing on [LinkedIn](https://www.linkedin.com/in
 | 03 | [Secure MCP Architecture](https://www.linkedin.com/posts/ilias-misailidis_microsoft-azure-microsoftfoundry-share-7536378566087925760-2Q6Y/) | How should a client handle untrusted instructions in a tool response? |
 | 04 | [Enterprise RAG Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-rag-share-7538213071417303040-xUBO/) | How do we check access before retrieval and record why a source was shown? |
 | 05 | [Multi-Agent Orchestration Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-multiagentsystems-share-7543311973254520832-ndrQ/) | When one agent delegates to another, whose permissions apply? |
+| 06 | A Valid Citation Can Still Be Wrong — [LinkedIn profile](https://www.linkedin.com/in/ilias-misailidis/) | How do we keep asynchronously retrieved evidence aligned with the active conversation-state revision? |
 
 ## Community Contributions & Impact
 
@@ -48,6 +49,10 @@ Analytics snapshot recorded on 1 January 2027, based on the five individual Link
 \* Members reached is summed across posts and may include the same people more than once. Social engagement rate is calculated as total social engagements divided by total impressions.
 
 Community discussions have explored per-agent identity and audit attribution, read-only MCP tools with human approval gates, indirect prompt injection, and access control and auditability in enterprise RAG.
+
+### Recent Microsoft Foundry community contributions
+
+- **2 Jan 2027 · Microsoft Foundry Blog** — Comment on [Hosted agent network egress controls in Foundry, step by step](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/hosted-agent-network-egress-controls-in-foundry-step-by-step/4583398): proposed a controlled HTTP redirect regression test to check whether the egress policy evaluates each destination independently, with policy decisions correlated against destination-side logs. The test was proposed, not reported as executed.
 
 ## Selected Microsoft certifications
 
