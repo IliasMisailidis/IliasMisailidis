@@ -89,6 +89,12 @@ I distinguish working local labs from proposed integrations or unverified produc
 
 [![Microsoft Certified: Azure AI Apps and Agents Developer Associate](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft Certified: Azure Network Engineer Associate](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft Certified: Azure Administrator Associate](assets/AZ-104.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft Certified: Windows Server Administrator Associate](assets/AZ-800-801.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft 365 Certified: Endpoint Administrator Associate](assets/MD-102.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
 
+### Microsoft Applied Skills
+
+| Achievement | Earned |
+| --- | --- |
+| [Generate reports with AI research agents](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/?tab=credentials-tab) | 2 Jan 2027 |
+
 ### Microsoft AI badges
 
 | Achievement | Issued by Microsoft |
