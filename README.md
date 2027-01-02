@@ -81,6 +81,8 @@ I distinguish working local labs from proposed integrations or unverified produc
 
 [Verified Microsoft Learn transcript](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · 6 active role-based certifications (1 Expert, 5 Associate).
 
+**Microsoft Learn transcript snapshot · 2 Jan 2027:** 9 active certifications in total (including fundamentals), 12 exams passed, 1 Applied Skills credential, 160 modules, 24 learning paths and 118 hours 34 minutes of completed training.
+
 ### Expert
 
 [![Microsoft Certified: Azure Solutions Architect Expert](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
@@ -93,7 +95,7 @@ I distinguish working local labs from proposed integrations or unverified produc
 
 | Achievement | Earned |
 | --- | --- |
-| [Generate reports with AI research agents](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/?tab=credentials-tab) | 2 Jan 2027 |
+| [Generate reports with AI research agents](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) | 2 Jan 2027 |
 
 ### Microsoft AI badges
 
