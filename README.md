@@ -58,6 +58,8 @@ Community discussions have explored per-agent identity and audit attribution, re
 
 - **2 Jan 2027 · Microsoft Foundry Blog** — Comment on [Hosted agent network egress controls in Foundry, step by step](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/hosted-agent-network-egress-controls-in-foundry-step-by-step/4583398): proposed a controlled HTTP redirect regression test to check whether the egress policy evaluates each destination independently, with policy decisions correlated against destination-side logs. The test was proposed, not reported as executed.
 
+- **2 Jan 2027 · Microsoft Foundry Blog** — Comment on [How Microsoft Foundry observes, evaluates and improves your agents, wherever they run](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/how-microsoft-foundry-observes-evaluates-and-improves-your-agents-wherever-they-/4581511): proposed tracking evidence freshness, authorization decisions and revision-aware regression checks alongside model evaluation, and shared [LAB-004](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG), a synthetic-data prototype with 10 passing local tests. Live Foundry integration remains planned.
+
 ## Microsoft certifications · Expert & Associate
 
 [Verified Microsoft Learn transcript](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · 6 active role-based certifications (1 Expert, 5 Associate).
