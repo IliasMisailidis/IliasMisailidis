@@ -60,6 +60,30 @@ Community discussions have explored per-agent identity and audit attribution, re
 
 - **2 Jan 2027 · Microsoft Foundry Blog** — Comment on [How Microsoft Foundry observes, evaluates and improves your agents, wherever they run](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/how-microsoft-foundry-observes-evaluates-and-improves-your-agents-wherever-they-/4581511): proposed tracking evidence freshness, authorization decisions and revision-aware regression checks alongside model evaluation, and shared [LAB-004](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG), a synthetic-data prototype with 10 passing local tests. Live Foundry integration remains planned.
 
+- **2 Jan 2027 · Microsoft Foundry Discussions** — [PALO Tri-Graph: evidence, context and authority](https://techcommunity.microsoft.com/discussions/azure-ai-foundry-discussions/palo-tri-graph-for-microsoft-foundry-agents--a-study-in-evidence-context-and-aut/4583741): proposed binding approvals to operation identifiers, resource versions and approved parameter digests, with idempotent execution where supported and read-only reconciliation before retrying uncertain writes. These are architecture recommendations, not reported production test results.
+
+## Multi-vendor engineering & architecture
+
+Microsoft Foundry is my current AI specialization; enterprise solutions also require interoperable networking, Linux infrastructure, open protocols, data platforms and operational tooling. My engineering and lab work brings these technology domains together.
+
+| Domain | Technologies and focus |
+| --- | --- |
+| Networking & security | Cisco networking, IP routing and switching, VLANs, ACLs, network segmentation, security operations and hybrid connectivity |
+| Hybrid infrastructure | Windows Server, Linux, Hyper-V, SCVMM, Active Directory and DNS |
+| AI integration | Microsoft Foundry, RAG, MCP, local LLM experimentation, Python, FastAPI and structured tool contracts |
+| Automation & IaC | Python, PowerShell, GitHub Actions; Terraform as an architecture and infrastructure-as-code focus |
+| Observability & AIOps | Prometheus, Grafana, Alertmanager, Loki, PRTG and evidence-based incident diagnosis |
+| Data platforms | PostgreSQL, Azure AI Search and access-aware enterprise retrieval |
+
+I distinguish working local labs from proposed integrations or unverified production results. Cloud portability and interoperability are architectural goals, not claims of AWS or Google Cloud certification.
+
+## Cisco credentials & networking
+
+- **Cisco Certified Network Associate (CCNA)** — earned credential; current validity not yet verified.
+- **Cisco CyberOps Associate** — earned credential; exact badge title and current validity pending verification.
+
+[Cisco and other credential evidence on Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly). Cisco credentials complement my Microsoft Azure networking and enterprise AI architecture focus; they are not included in the active Microsoft certification count.
+
 ## Microsoft certifications · Expert & Associate
 
 [Verified Microsoft Learn transcript](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · 6 active role-based certifications (1 Expert, 5 Associate).
