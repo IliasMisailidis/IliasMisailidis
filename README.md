@@ -54,9 +54,17 @@ Community discussions have explored per-agent identity and audit attribution, re
 
 - **2 Jan 2027 · Microsoft Foundry Blog** — Comment on [Hosted agent network egress controls in Foundry, step by step](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/hosted-agent-network-egress-controls-in-foundry-step-by-step/4583398): proposed a controlled HTTP redirect regression test to check whether the egress policy evaluates each destination independently, with policy decisions correlated against destination-side logs. The test was proposed, not reported as executed.
 
-## Selected Microsoft certifications
+## Microsoft certifications · Expert & Associate
 
-[![AI-103 · AI Apps and Agents](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-305 · Solutions Architect](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![AZ-700 · Network Engineer](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
+[Verified Microsoft Learn transcript](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · 6 active role-based certifications (1 Expert, 5 Associate).
+
+### Expert
+
+[![Microsoft Certified: Azure Solutions Architect Expert](assets/AZ-305.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
+
+### Associate
+
+[![Microsoft Certified: Azure AI Apps and Agents Developer Associate](assets/AI-103.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft Certified: Azure Network Engineer Associate](assets/AZ-700.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft Certified: Azure Administrator Associate](assets/AZ-104.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft Certified: Windows Server Administrator Associate](assets/AZ-800-801.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) [![Microsoft 365 Certified: Endpoint Administrator Associate](assets/MD-102.svg)](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0)
 
 ### Microsoft AI badges
 
