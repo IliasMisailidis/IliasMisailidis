@@ -4,9 +4,15 @@
 
 **Senior Microsoft Systems Engineer at Uni Systems**
 
-I design hybrid Microsoft infrastructure and build diagnostic workflows with Python and PowerShell. My work spans Azure, Hyper-V, SCVMM and observability. I want engineers to see **what an agent observed, what it inferred and who can approve a change**.
+I design and build secure Enterprise AI and hybrid cloud architectures, transforming traditional infrastructure into intelligent, agent-driven ecosystems.
 
-Before Uni Systems, I supported maritime IT operations across seven countries at Angelicoussis Group and led an ICT support team in the Hellenic Navy.
+My work focuses on Microsoft Foundry, Agentic AI, RAG, Model Context Protocol (MCP), AI Governance and AIOps, integrating AI capabilities with Microsoft Azure, Hyper-V, SCVMM and enterprise observability platforms.
+
+I believe Enterprise AI must be secure, explainable and accountable. Engineers should understand **what an AI agent observed, what it inferred, what evidence supports its decisions, and who is authorized to approve an action.**
+
+Before Uni Systems, I supported maritime IT operations across seven countries at Angelicoussis Group and led an ICT support team in the Hellenic Navy, developing extensive experience in mission-critical infrastructure and technical leadership.
+
+My current focus is on secure, scalable and governed Enterprise AI architectures, combining intelligent automation with human oversight.
 
 [LinkedIn](https://www.linkedin.com/in/ilias-misailidis/) · [Google Scholar](https://scholar.google.com/citations?user=qPBsXSIAAAAJ) · [Microsoft Learn](https://learn.microsoft.com/en-gb/users/iliaspmisailidis-9652/transcript/7k42kunpkowoqe0) · [Microsoft Tech Community](https://techcommunity.microsoft.com/users/iliasmisailidis/770533) · [Credly](https://www.credly.com/users/ilias-p-misailidis/badges/credly) · [Sessionize Speaker Profile](https://sessionize.com/ilias-p-misailidis/)
 
@@ -17,7 +23,7 @@ Before Uni Systems, I supported maritime IT operations across seven countries at
 | [01 · MCP weather tool](https://github.com/IliasMisailidis/MCP-Server) | Can a successful HTTP response break an AI tool? [Trace a request](https://github.com/IliasMisailidis/MCP-Server/blob/main/projects/project-001-weather-agent/docs/student-guide/08-contract-check.md) through FastMCP and FastAPI with a simulated provider. | [![Lab checks](https://github.com/IliasMisailidis/MCP-Server/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/MCP-Server/actions/workflows/portfolio-checks.yml) |
 | [02 · Hybrid AIOps](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot) | When is an HTTP 503 enough to identify a cause? [Grade two reports](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/tree/main/labs/incident-evaluation) against the same incident with different evidence. | [![Lab checks](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/Cloud-AI-Troubleshoot/actions/workflows/portfolio-checks.yml) |
 | [03 · Architecture Academy](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy) | Why did a valid number lead to bad advice? [Teach a 25-minute workshop](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy/tree/main/workshops/contract-review) with a Python exercise and a review key. | [![Lab checks](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/Enterprise-AI-Cloud-Architect-Academy/actions/workflows/portfolio-checks.yml) |
-| [04 · Secure Enterprise RAG](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG) | Can a valid citation become stale? [Run the local lab](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG/blob/main/docs/student-guide.md) to reject superseded retrieval and generation, unauthorized evidence, and invalid citations. Local read-only MCP works over STDIO; an Azure AI Search query adapter is mock-tested, with live cloud integration pending. | [![Lab checks](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG/actions/workflows/portfolio-checks.yml) |
+| [04 · Secure Enterprise RAG](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG) | Can a valid citation become stale? [Run the local lab](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG/blob/main/docs/student-guide.md) to reject superseded retrieval and generation, unauthorized evidence, and invalid citations. Phase 04 adds a trusted SHA-256 manifest, grant revocation and synthetic tenant isolation. The 68-test suite covers local MCP STDIO and mocked Azure AI Search and Foundry agent adapters; live cloud integration remains pending. | [![Lab checks](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG/actions/workflows/portfolio-checks.yml/badge.svg?branch=main)](https://github.com/IliasMisailidis/Foundry-Secure-Enterprise-RAG/actions/workflows/portfolio-checks.yml) |
 
 ### Microsoft Foundry · What the tests prove
 
