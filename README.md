@@ -34,18 +34,18 @@ Six design questions guide my writing on [LinkedIn](https://www.linkedin.com/in/
 | 03 | [Secure MCP Architecture](https://www.linkedin.com/posts/ilias-misailidis_microsoft-azure-microsoftfoundry-share-7536378566087925760-2Q6Y/) | How should a client handle untrusted instructions in a tool response? |
 | 04 | [Enterprise RAG Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-rag-share-7538213071417303040-xUBO/) | How do we check access before retrieval and record why a source was shown? |
 | 05 | [Multi-Agent Orchestration Architecture](https://www.linkedin.com/posts/ilias-misailidis_enterpriseai-aiarchitecture-multiagentsystems-share-7543311973254520832-ndrQ/) | When one agent delegates to another, whose permissions apply? |
-| 06 | A Valid Citation Can Still Be Wrong — [LinkedIn profile](https://www.linkedin.com/in/ilias-misailidis/) | How do we keep asynchronously retrieved evidence aligned with the active conversation-state revision? |
+| 06 | [A Valid Citation Can Still Be Wrong](https://www.linkedin.com/posts/ilias-misailidis_microsoftfoundry-agenticai-rag-share-7545034910982492160-FHQ-) | How do we keep asynchronously retrieved evidence aligned with the active conversation-state revision? |
 
 ## Community Contributions & Impact
 
 Member of [Microsoft Tech Community](https://techcommunity.microsoft.com/users/iliasmisailidis/770533) since 25 August 2020.
 
-**LinkedIn series · December 2026**  
-Analytics snapshot recorded on 1 January 2027, based on the five individual LinkedIn post exports.
+**LinkedIn series · December 2026 – January 2027**  
+Combined snapshot: five December post exports received 1 January 2027 and the sixth post export received 2 January 2027. Counts are cumulative at each export, not a simultaneous refresh.
 
-| Published posts | Impressions | Members reached* | Social engagements | Reactions | Comments | Reposts | Social engagement rate |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 5 | 763 | 402 | 23 | 16 | 7 | 0 | 3.01% |
+| Published posts | Impressions | Members reached* | Social engagements | Reactions | Comments | Reposts | Saves | Social engagement rate |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 6 | 823 | 437 | 24 | 16 | 7 | 0 | 1 | 2.92% |
 
 \* Members reached is summed across posts and may include the same people more than once. Social engagement rate is calculated as total social engagements divided by total impressions.
 
