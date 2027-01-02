@@ -52,6 +52,9 @@ Community discussions have explored per-agent identity and audit attribution, re
 
 ### Recent Microsoft Foundry community contributions
 
+- **1 Jan 2027 · Microsoft Q&A** — [Enterprise RAG: stale context and citation drift](https://learn.microsoft.com/en-au/answers/questions/6108941/handling-stale-context-and-citation-drift-in-multi): proposed a revision-aware validation gate and an asynchronous retrieval regression test.
+- **2 Jan 2027 · Microsoft Q&A** — [DNS delay in VNet-injected hosted agents](https://learn.microsoft.com/en-us/answers/questions/6043903/networking-dns-delay-in-vnet-injected-hosted-agent): proposed a diagnostic-agent DNS propagation probe, separate UDP/TCP and private endpoint checks, and a bounded readiness gate. These are troubleshooting recommendations, not reported live test results.
+
 - **2 Jan 2027 · Microsoft Foundry Blog** — Comment on [Hosted agent network egress controls in Foundry, step by step](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/hosted-agent-network-egress-controls-in-foundry-step-by-step/4583398): proposed a controlled HTTP redirect regression test to check whether the egress policy evaluates each destination independently, with policy decisions correlated against destination-side logs. The test was proposed, not reported as executed.
 
 ## Microsoft certifications · Expert & Associate
