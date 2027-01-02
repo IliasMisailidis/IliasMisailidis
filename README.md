@@ -6,7 +6,7 @@
 
 I design and build secure Enterprise AI and hybrid cloud architectures, transforming traditional infrastructure into intelligent, agent-driven ecosystems.
 
-My work focuses on Microsoft Foundry, Agentic AI, RAG, Model Context Protocol (MCP), AI Governance and AIOps, integrating AI capabilities with Microsoft Azure, Hyper-V, SCVMM and enterprise observability platforms.
+My work focuses on Microsoft Foundry, Agentic AI & Multi-Agent Systems, RAG, Model Context Protocol (MCP), AI Governance and AIOps, integrating AI capabilities with Microsoft Azure, Hyper-V, SCVMM and enterprise observability platforms.
 
 I believe Enterprise AI must be secure, explainable and accountable. Engineers should understand **what an AI agent observed, what it inferred, what evidence supports its decisions, and who is authorized to approve an action.**
 
